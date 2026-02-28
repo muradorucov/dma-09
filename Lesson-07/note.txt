@@ -1,0 +1,9 @@
+1. flex-container 
+2. flex-item 
+
+
+
+main axis =>
+cross axis=>
+x=>
+y=>

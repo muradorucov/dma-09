@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.card {
+  width: 315px;
+  height: 200px;
+  min-width: 300px;
+  background-color: #8e44ad;
+  margin: 10px;
+  color: #ffffff;
+  border-radius: 10px;
+  padding-left: 15px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.cart_name {
+  font-weight: bold;
+  font-size: 20px;
+  padding-bottom: 15px;
+  font-family: monospace;
+}
+
+#cart_num {
+  font-weight: 200px;
+  font-size: 25px;
+  margin-top: -5px;
+}
+
+#cart_name {
+  font-weight: bold;
+  font-size: 20px;
+  padding-bottom: 15px;
+  font-family: monospace;
+}
+
+#chip_img {
+  width: 50px;
+  padding-top: 35px;
+  margin-left: -5px;
+}
+
+#visa_img {
+  width: 100px;
+  height: 35px;
+  margin-right: 20px;
+  margin-top: -10px;
+}
+
+#valid {
+  font-size: 9px;
+}
+
+#valid,
+#date {
+  font-family: "Tahoma", sans-serif;
+}
+
+.card:nth-child(2) {
+  background-color: #009432;
+}
+
+.card:nth-child(3) {
+  background-color: #0652dd;
+}
+
+.card:nth-child(4) {
+  background-color: #161617;
+}
+
+.d-flex {
+  display: flex;
+  justify-content: space-between;
+}

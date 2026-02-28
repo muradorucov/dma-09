@@ -1,0 +1,6 @@
+delete 
+edit 
+search 
+sort 
+storage 
+pagination 

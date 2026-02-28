@@ -1,0 +1,84 @@
+.hey {
+  max-width: 1000px;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  width: 315px;
+  height: 220px;
+  background-color: #8e44ad;
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffffff;
+  border-radius: 10px;
+  padding-left: 15px;
+  margin: 10px;
+}
+
+div {
+  display: block;
+}
+
+#logo {
+  width: 100px;
+
+}
+
+.f4 {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+#chipimg {
+  width: 50px;
+  padding-top: 35px;
+  margin-left: -5px;
+
+}
+
+img {
+  margin: content-box;
+}
+
+#card-number {
+  font-weight: 200;
+  font-size: 25px;
+  margin-top: -5px;
+}
+
+#card-name {
+  font-weight: bold;
+  font-size: 20px;
+  padding-bottom: 15px;
+  font-family: monospace;
+
+}
+
+p {
+  margin: 0;
+}
+
+#val {
+  font-family: 'Tahoma', sans-serif;
+  font-size: 9px;
+}
+
+#child-1 {
+  background-color: #009432;
+}
+
+#child-2 {
+  background-color: #0652DD;
+}
+
+#child-3 {
+  background-color: #161617;
+}
+
+body {
+  display: block;
+  margin: 8px;
+}

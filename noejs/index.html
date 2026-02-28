@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+
+
+
+  <script>
+
+
+    // all blogs
+    fetch("http:localhost:3300/blogs", {
+      method: "GET"
+    })
+
+
+    // create blogs
+    fetch("http:localhost:3300/blogs", {
+      method: "POST",
+      body: JSON.stringify({
+        title: "lorem",
+        desc: "lorem lorem",
+        img: "https:/rfbrhfbrf.com/efjb"
+      }),
+      headers: {
+        "Content-type": "application/json"
+      }
+    })
+
+
+    // single blog
+    fetch("http:localhost:3300/blogs/4", {
+      method: "GET"
+    })
+
+    // edit blog
+    fetch("http:localhost:3300/blogs/3", {
+      method: "PUT",
+      body: JSON.stringify({
+        title: "lorem",
+        desc: "lorem lorem",
+        img: "https:/rfbrhfbrf.com/efjb"
+      }),
+      headers: {
+        "Content-type": "application/json"
+      }
+    })
+
+    const req = {
+      method: "PUT",
+      body: JSON.stringify({
+        title: "lorem",
+        desc: "lorem lorem",
+        img: "https:/rfbrhfbrf.com/efjb"
+      }),
+      headers: {
+        "Content-type": "application/json"
+      },
+    }
+
+
+    // delete blog
+    fetch("http:localhost:3300/blogs/4", {
+      method: "DELETE"
+    })
+
+  </script>
+
+</body>
+
+</html>

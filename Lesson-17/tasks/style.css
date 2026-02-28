@@ -1,0 +1,42 @@
+body {
+    display: block;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    background-color: white;
+    margin: 8px;
+    padding: 20px;
+}
+
+html {
+    display: block;
+}
+
+.card {
+    width: 250px;
+    height: auto;
+    min-width: 300px;
+    background-color: purple;
+    margin: 10px;
+    font-family: 'Times New Roman', Times, serif;
+     color: #ffffff;
+    border-radius: 10px;
+    padding-left: 15px;
+}
+
+.shekil {
+    width: 500px;
+    height: auto;
+}
+img{
+    width:  80px;
+    background-color: purple;
+}
+.imgchip {
+    width: 30px;
+    padding-top: 35px;
+    margin-left: 15px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

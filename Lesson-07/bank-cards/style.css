@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 700px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace;
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    gap: 30px;
+
+
+    .card {
+      width: 320px;
+      height: 200px;
+      border-radius: 10px;
+      padding: 20px 15px;
+
+      &:nth-child(1) {
+        background-color: #8e44ad;
+      }
+
+      &:nth-child(2) {
+        background-color: #009432;
+      }
+
+      &:nth-child(3) {
+        background-color: #0652DD;
+      }
+
+      &:nth-child(4) {
+        background-color: #161617;
+      }
+
+      .card-icon {
+        img {
+          width: 50px;
+          height: 50px;
+        }
+      }
+
+      .card-number {
+        font-size: 25px;
+      }
+
+      .card-user-name {
+        font-weight: 700;
+        font-family: monospace;
+        font-size: 20px;
+        text-transform: uppercase;
+      }
+
+      .valid-visaLogo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 15px;
+
+        .valid {
+          font-family: 'Tahoma', sans-serif;
+
+          .valid-text {
+            font-size: 9px;
+          }
+        }
+
+        .visaLogo {
+          img {
+            width: 100px;
+            height: 35px;
+          }
+        }
+      }
+    }
+  }
+
+}

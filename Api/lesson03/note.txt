@@ -1,0 +1,5 @@
+get all data 
+single data 
+create data 
+delete data 
+update data 

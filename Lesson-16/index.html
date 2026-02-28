@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liquid Blob Button</title>
+
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      background: #1a1a1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .blob-btn {
+      padding: 18px 38px;
+      background: #4c8bf5;
+      color: #fff;
+      font-size: 18px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition:
+        transform .4s ease,
+        border-radius .4s ease,
+        background .4s ease;
+    }
+
+    .blob-btn::after {
+      content: "";
+      position: absolute;
+      top: -20px;
+      left: 20px;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 50%;
+      transition:
+        transform .5s ease,
+        opacity .5s ease,
+        width .5s ease,
+        height .5s ease;
+      opacity: 0;
+    }
+
+    .blob-btn:hover {
+      transform: scale(1.08) rotate(-1deg);
+      border-radius: 34px;
+      background: #76a9ff;
+    }
+
+    .blob-btn:hover::after {
+      opacity: 1;
+      transform: translateY(90px) translateX(40px) scale(2.6);
+      width: 55px;
+      height: 55px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button class="blob-btn">Liquid Button</button>
+
+</body>
+
+</html>

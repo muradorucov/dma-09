@@ -1,0 +1,51 @@
+p {
+  font-size: 24px;
+  width: 60%;
+  font-family: Roboto;
+}
+h2 {
+  font-family: Roboto Slab;
+  font-size: 55px;
+  text-align: left;
+}
+body {
+  width: 70%;
+  max-width: 1320px;
+  margin-inline: auto;
+  display: flex;
+  font-family: Roboto;
+}
+.one {
+  margin-left: 250px;
+  width: 314px;
+  height: 315px;
+}
+.about {
+  display: flex;
+  
+}
+.time {
+  display: flex;
+}
+.time2 {
+  display: flex;
+}
+h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px;
+  display: block;
+}
+span {
+  font-size: 18px;
+  font-family: Roboto;
+  margin-left: 0;
+}
+#size {
+  width: 55%;
+  margin-left: 10%;
+  display: flex;
+}
+.shedule {
+  margin: 10px;
+}

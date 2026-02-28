@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: black;
+  color: #fff;
+}
+
+p::selection {
+  color: #fff;
+  background-color: red;
+}
+
+body {
+  font-family: "Mulish", sans-serif;
+  line-height: 1.7;
+  color: gray;
+  font-weight: 300;
+  font-size: 1.1rem;
+}
+
+h2,
+h4 {
+  color: #000;
+}
+
+h2 {
+  line-height: 1.2;
+  font-weight: 900;
+  font-size: 3rem;
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+section {
+  max-width: 1320px;
+  width: 70%;
+  margin-inline: auto;
+  margin-bottom: 100px;
+}
+
+.section-title {
+  width: 50%;
+  min-width: 300px;
+  text-align: center;
+  margin: 50px auto 150px;
+}
+
+.teachers {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col {
+  width: calc(100%/3);
+  padding-inline: 15px;
+}
+
+.box {
+  text-align: center;
+  border: 1px solid #e9ecef;
+  padding: 30px;
+  margin-bottom: 100px;
+}
+
+.box h4 {
+  margin-block: 24px 8px;
+  font-weight: 500;
+  line-height: 1.2;
+  font-size: 1.2rem;
+}
+
+.box .position {
+  color: #adb5bd;
+}
+
+.box p.info {
+  margin-block: 1rem;
+}
+
+img {
+  width: 50%;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: -100px;
+}
+
+@media screen and (max-width:990px) {
+  .col {
+    width: 50%;
+  }
+
+}
+
+
+@media screen and (max-width:568px) {
+  .col {
+    width: 100%;
+  }
+}

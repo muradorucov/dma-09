@@ -1,0 +1,67 @@
+body {
+  font-family: "Oswald", sans-serif;
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.all-members {
+  text-align: center;
+}
+
+h2,h4{
+  color: rgb(34, 34, 34);
+  font-family: "Oswald", sans-serif;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  font-weight: normal;
+  line-height: 24px;
+  color: rgb(119, 119, 119);
+}
+
+h4 {
+  margin-bottom: 5px;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+span {
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: rgb(119, 119, 119);
+}
+
+.members {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+
+}
+
+.img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+
+.member {
+  text-align: center;
+  max-width: 220px;
+}
+
+.header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0px auto 75px;
+}

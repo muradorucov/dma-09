@@ -1,0 +1,42 @@
+body {
+    font-family: "Roboto", sans-serif;
+    
+    max-width: 1320px;
+    margin-inline: auto;
+    width: 70%;
+}
+section{
+    text-align: center;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+p{
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    font-weight: normal;
+    line-height: 24px;
+    color: #777777;
+    margin-bottom: 20px;
+    
+}
+h3{
+    font-family: "Oswald", sans-serif;
+    font-size: 36px;
+    color: #222222;
+    margin-bottom: 12px;
+}
+h6{
+    margin-bottom: 5px;
+    color: #222222;
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+
+}
+
+.flex>div{
+  padding: 10px;
+}

@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    line-height: 24px;
+    color: #777777;
+
+}
+
+h2,
+h4 {
+    font-family: "Oswald", sans-serif;
+    color: #222222;
+}
+
+.container {
+    max-width: 1170px;
+    width: 75%;
+    margin: 0 auto;
+}
+
+#members {
+    margin-top: 50px;
+    text-align: center;
+    .members-title {
+        margin-bottom: 75px;
+
+        h2 {
+            margin-bottom: 12px;
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+    .members-cards {
+        display: flex;
+        gap: 20px;
+        .members-card {
+            width: calc((100% - 60px) / 4);
+            .members-card-img {
+                img {
+                    display: block;
+                    width: 100%;
+                }
+            }
+            .member-card-info {
+                margin-top: 30px;
+
+                .member-name {
+                    margin-bottom: 5px;
+                }
+            }
+        }
+    }
+}

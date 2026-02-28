@@ -1,0 +1,32 @@
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+main{
+    width: 70%;
+    max-width: 1140px;
+    margin: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td{
+    border: 1px solid #80ced6;
+    padding: 10px;
+    
+}
+
+h1,h3{
+    font-weight: 900;
+}
+
+p,ul{
+    box-sizing: border-box;
+    background-color: #f0fff8;
+    padding: 30px;
+    border: 1px solid #80ced6;
+    border-radius: 10px;
+}

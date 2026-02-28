@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@font-face {
+    font-family: "Roboto" ;
+    src: url("fonts/Roboto_Slab/RobotoSlab-VariableFont_wght.ttf")
+}
+
+@font-face {
+    font-family: "Roboto Slab";
+    src: url("fonts/Roboto_Slab/RobotoSlab-VariableFont_wght.ttf");
+}
+body{
+    font-family: "Roboto";
+
+}
+.container {
+    width: 1300px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.course-info {
+    margin-top: 100px;
+    .title {
+        margin-bottom: 50px;
+        font-size: 55px;
+        font-family: "Roboto Slab";
+    }
+    .course-info-content-img {
+        display: flex;
+        justify-content: space-between;
+        .course-info-content {
+            flex-basis: 60% ;
+            p {
+                margin-bottom: 30px;
+                font-size: 24px;
+                
+            }
+        }
+        .course-info-img {
+            img {
+                width: 315px;
+                height: 315px;
+            }
+        }
+    }
+    .main-box-bottom {
+        display: flex;
+        align-items: center;
+        gap: 100px;
+       
+        .bottom-boxes {
+            display: flex;
+            gap: 10px;
+            .bottom-box {
+                padding-right: 5px;
+                h3 {
+                    font-size: 22px;
+                    margin-bottom: 10px;
+                }
+                p {
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+}
